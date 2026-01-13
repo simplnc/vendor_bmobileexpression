@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Copyright (C) 2025 The LineageOS Project
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+         http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+-->
+<fontCustomization>
+    <!-- Accuratist Font Family -->
+    <familyCustomization name="accuratist">
+        <font weight="400" style="normal">Accuratist-Regular.ttf</font>
+        <font weight="500" style="normal">Accuratist-Medium.ttf</font>
+        <font weight="700" style="normal">Accuratist-Bold.ttf</font>
+    </familyCustomization>
+
+    <!-- Hercules Font Family -->
+    <familyCustomization name="hercules">
+        <font weight="400" style="normal">Hercules-Regular.ttf</font>
+        <font weight="500" style="normal">Hercules-Medium.ttf</font>
+        <font weight="700" style="normal">Hercules-Bold.ttf</font>
+        <font weight="900" style="normal">Hercules-Black.ttf</font>
+    </familyCustomization>
+
+    <!-- iOS Font Family -->
+    <familyCustomization name="ios">
+        <font weight="400" style="normal">IOS-Regular.ttf</font>
+        <font weight="500" style="normal">IOS-Medium.ttf</font>
+        <font weight="700" style="normal">IOS-Bold.ttf</font>
+        <font weight="600" style="normal">IOS-SemiBold.ttf</font>
+    </familyCustomization>
+
+    <!-- Nothing Font Family -->
+    <familyCustomization name="nothing">
+        <font weight="300" style="normal">Nothing-Light.ttf</font>
+        <font weight="400" style="normal">Nothing-Regular.ttf</font>
+        <font weight="500" style="normal">Nothing-Medium.ttf</font>
+        <font weight="700" style="normal">Nothing-Bold.ttf</font>
+    </familyCustomization>
+
+    <!-- OnePlus Font Family -->
+    <familyCustomization name="oneplus">
+        <font weight="400" style="normal">OnePlusSans-Regular.ttf</font>
+        <font weight="500" style="normal">OnePlusSans-Medium.ttf</font>
+        <font weight="700" style="normal">OnePlusSans-Bold.ttf</font>
+    </familyCustomization>
+
+    <!-- San Francisco Pro Font Family -->
+    <familyCustomization name="sanfranciscopro">
+        <font weight="300" style="normal">SF-Pro-Display-Light.ttf</font>
+        <font weight="400" style="normal">SF-Pro-Display-Regular.ttf</font>
+        <font weight="500" style="normal">SF-Pro-Display-Medium.ttf</font>
+        <font weight="600" style="normal">SF-Pro-Display-Semibold.ttf</font>
+        <font weight="700" style="normal">SF-Pro-Display-Bold.ttf</font>
+    </familyCustomization>
+
+    <!-- Samsung One Font Family -->
+    <familyCustomization name="samsungone">
+        <font weight="300" style="normal">SamsungOne-Light.ttf</font>
+        <font weight="400" style="normal">SamsungOne-Regular.ttf</font>
+        <font weight="500" style="normal">SamsungOne-Medium.ttf</font>
+        <font weight="700" style="normal">SamsungOne-Bold.ttf</font>
+    </familyCustomization>
+
+    <!-- Slim Font Family -->
+    <familyCustomization name="slim">
+        <font weight="300" style="normal">Slim-Light.ttf</font>
+        <font weight="400" style="normal">Slim-Regular.ttf</font>
+        <font weight="500" style="normal">Slim-Medium.ttf</font>
+        <font weight="700" style="normal">Slim-Bold.ttf</font>
+    </familyCustomization>
+</fontCustomization>

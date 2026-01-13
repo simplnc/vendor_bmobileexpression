@@ -1,0 +1,81 @@
+// Copyright (C) 2025 The LineageOS Project
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//      http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+soong_namespace {
+}
+
+// Font and icon customization handled through overlays and direct file copying
+// No APK applications needed - everything works via runtime resource overlays
+
+// RisingOS Icon Packs
+runtime_resource_overlay {
+    name: "IconPackAcherusAndroidOverlay",
+    theme: "Acherus",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "IconPackAuroraAndroidOverlay",
+    theme: "Aurora",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "IconPackCircularAndroidOverlay",
+    theme: "Circular",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "IconPackFilledAndroidOverlay",
+    theme: "Filled",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "IconPackOOSAndroidOverlay",
+    theme: "OOS",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "IconPackSamAndroidOverlay",
+    theme: "Sam",
+    product_specific: true,
+}
+
+// RisingOS Icon Shapes
+runtime_resource_overlay {
+    name: "IconShapeCloudyOverlay",
+    theme: "Cloudy",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "IconShapeCylinderOverlay",
+    theme: "Cylinder",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "IconShapeFlowerOverlay",
+    theme: "Flower",
+    product_specific: true,
+}
+
+runtime_resource_overlay {
+    name: "IconShapeHeartOverlay",
+    theme: "Heart",
+    product_specific: true,
+}
